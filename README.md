@@ -1,8 +1,8 @@
-# Seq2Seq Language Translation (German → English)
+# Seq2Seq Text Generation (PyTorch)
 
 ## Overview
 
-This project implements a neural machine translation system using a Sequence-to-Sequence (Seq2Seq) model with an LSTM encoder-decoder architecture in PyTorch.
+This project implements a Seq2Seq (LSTM encoder-decoder) model in PyTorch for text generation. The model learns patterns from text data and generates new sequences based on learned context.
 
 The model translates German sentences into English using the Multi30k dataset.
 
